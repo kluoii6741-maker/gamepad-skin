@@ -14,7 +14,7 @@
     background-repeat: no-repeat;
     background-position: center 46%;
     clip-path: polygon(0 25%, 1% 19%, 4% 14%, 10% 9%, 20% 5%, 32% 1%, 43% 0, 57% 0, 68% 1%, 80% 5%, 90% 9%, 96% 14%, 99% 19%, 100% 25%, 99% 43%, 98% 59%, 96% 75%, 93% 88%, 89% 97%, 83% 100%, 78% 98%, 73% 92%, 68% 82%, 65% 76%, 35% 76%, 32% 82%, 27% 92%, 22% 98%, 17% 100%, 11% 97%, 7% 88%, 4% 75%, 2% 59%, 1% 43%);
-    filter: drop-shadow(0 0 3px #ff1010) drop-shadow(0 0 7px rgba(255, 16, 16, 0.7));
+    filter: drop-shadow(0 0 5px #ff1010) drop-shadow(0 0 14px rgba(255, 16, 16, 0.95));
     pointer-events: none;
     z-index: 0;
 }
