@@ -1,22 +1,34 @@
-
-/* Dark red anime Xbox controller skin */
+/* Anime base artwork for the Xbox controller */
 .controller {
     background: transparent !important;
     position: relative;
+    isolation: isolate;
 }
 
 .controller::before {
     content: "";
     position: absolute;
     inset: 0;
-    background-image: url("https://raw.githubusercontent.com/kluoii6741-maker/gamepad-skin/main/96d7461c-0bba-4f44-9a2f-63ce73a3dd1b.png");
-    background-size: contain;
+    background-image: url("https://raw.githubusercontent.com/kluoii6741-maker/gamepad-skin/main/d072d120ec08f99d5d0f00adf4ee964c.jpg");
+    background-size: cover;
     background-repeat: no-repeat;
-    background-position: center;
+    background-position: center 46%;
+    clip-path: polygon(0 25%, 1% 19%, 4% 14%, 10% 9%, 20% 5%, 32% 1%, 43% 0, 57% 0, 68% 1%, 80% 5%, 90% 9%, 96% 14%, 99% 19%, 100% 25%, 99% 43%, 98% 59%, 96% 75%, 93% 88%, 89% 97%, 83% 100%, 78% 98%, 73% 92%, 68% 82%, 65% 76%, 35% 76%, 32% 82%, 27% 92%, 22% 98%, 17% 100%, 11% 97%, 7% 88%, 4% 75%, 2% 59%, 1% 43%);
+    filter: drop-shadow(0 0 3px #ff1010) drop-shadow(0 0 7px rgba(255, 16, 16, 0.7));
     pointer-events: none;
     z-index: 0;
 }
 
 .controller * {
     --red: #ff1010;
+}
+
+.controller .trigger {
+    background-color: #101010;
+}
+
+.controller .pressed {
+    background-color: #080808 !important;
+    border-color: #ff1010 !important;
+    box-shadow: inset 0 0 0 2px #ff1010, 0 0 8px rgba(255, 16, 16, 0.95) !important;
 }
