@@ -1,0 +1,22 @@
+
+/* Dark red anime Xbox controller skin */
+.controller {
+    background: transparent !important;
+    position: relative;
+}
+
+.controller::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("https://raw.githubusercontent.com/kluoii6741-maker/gamepad-skin/main/96d7461c-0bba-4f44-9a2f-63ce73a3dd1b.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.controller * {
+    --red: #ff1010;
+}
